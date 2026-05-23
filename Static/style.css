@@ -1,0 +1,236 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    font-family: 'Segoe UI', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    transition: 0.5s;
+
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode {
+
+    background:
+    linear-gradient(
+        135deg,
+        #141e30,
+        #243b55
+    );
+
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+
+    width: 420px;
+
+    background:
+    rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(20px);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    color: white;
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.2);
+
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h1 {
+
+    text-align: center;
+    margin-bottom: 25px;
+
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.input-group {
+
+    margin-bottom: 20px;
+
+}
+
+label {
+
+    display: block;
+    margin-bottom: 8px;
+
+}
+
+input,
+select {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    outline: none;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    transform: scale(1.03);
+
+}
+
+.theme-btn {
+
+    background: #111827;
+    color: white;
+
+    margin-bottom: 20px;
+
+}
+
+.swap-btn {
+
+    background: #f59e0b;
+    color: white;
+
+    margin-bottom: 20px;
+
+}
+
+.convert-btn {
+
+    background: #4facfe;
+    color: white;
+
+    margin-bottom: 20px;
+
+}
+
+/* =========================
+   RESULT
+========================= */
+
+.result-box {
+
+    background:
+    rgba(255,255,255,0.12);
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+#result {
+
+    margin-bottom: 10px;
+
+}
+
+/* =========================
+   HISTORY
+========================= */
+
+.history {
+
+    background:
+    rgba(255,255,255,0.12);
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+}
+
+.history ul {
+
+    list-style: none;
+
+    margin-top: 10px;
+
+}
+
+.history li {
+
+    margin-bottom: 10px;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    background:
+    rgba(255,255,255,0.08);
+
+}
